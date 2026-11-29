@@ -2,13 +2,21 @@
 
 # 👋 Oseroddroid
 
-Développeur full-stack — 60 projets pédagogiques réalisés en JavaScript, du CRUD simple aux applications complètes React / Express / Next.js.
+Développeur full-stack polyglotte — 60 projets pédagogiques : JavaScript/React/Express/Next.js, plus Go, C#/.NET, PHP/Laravel, MongoDB, Java, Python et Ruby.
 
 [![GitHub followers](https://img.shields.io/github/followers/Oseroddroid?style=for-the-badge&logo=github)](https://github.com/Oseroddroid)
 [![Repositories](https://img.shields.io/github/repos/Oseroddroid?style=for-the-badge&logo=github)](https://github.com/Oseroddroid?tab=repositories)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 [![Node.js](https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Go](https://img.shields.io/badge/Go-1.22-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![Java](https://img.shields.io/badge/Java-21-007396?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/)
+[![C#](https://img.shields.io/badge/C%23-.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Ruby](https://img.shields.io/badge/Ruby-3.x-CC342D?style=for-the-badge&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-4724830?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
 </div>
 
@@ -18,7 +26,9 @@ Développeur full-stack — 60 projets pédagogiques réalisés en JavaScript, d
 |---|---|
 | Front-end | JavaScript, React 18, Vite, React Router, HTML, CSS |
 | Back-end | Node.js, Express 4, API REST, JWT, middleware |
-| Données | SQL avancé (HackerRank vérifié), JSON, SQLite, Prisma |
+| Autres langages | Go, Java (JVM), C# / ASP.NET Core, Ruby, Python |
+| Framework PHP | Laravel 11 (routes, contrôleurs, validation, artisan) |
+| Données | SQL avancé (HackerRank vérifié), MongoDB, JSON, SQLite, Prisma |
 | Outils | Git, GitHub, PowerShell, npm, VS Code |
 | Pratiques | CRUD, validation, seed, documentation pédagogique, examens /40 |
 
